@@ -1,0 +1,43 @@
+{
+  "FixedFileInfo": {
+    "FileVersion": {
+      "Major": 6,
+      "Minor": 0,
+      "Patch": 0,
+      "Build": 3
+    },
+    "ProductVersion": {
+      "Major": 6,
+      "Minor": 0,
+      "Patch": 0,
+      "Build": 3
+    },
+    "FileFlagsMask": "3f",
+    "FileFlags ": "00",
+    "FileOS": "040004",
+    "FileType": "01",
+    "FileSubType": "00"
+  },
+  "StringFileInfo": {
+    "Comments": "Lucky Game Tools",
+    "CompanyName": "",
+    "FileDescription": "Lucky Game Tools",
+    "InternalName": "",
+    "LegalCopyright": "Copyright (C) 2026 Lucky Corporation",
+    "LegalTrademarks": "",
+    "OriginalFilename": "GamePowerWin64.exe",
+    "PrivateBuild": "",
+    "ProductName": "Lucky Game Tools",
+    "FileVersion":  "6.0.0.3",
+    "ProductVersion": "6.0.0.3",
+    "SpecialBuild": ""
+  },
+  "VarFileInfo": {
+    "Translation": {
+      "LangID": "0409",
+      "CharsetID": "04B0"
+    }
+  },
+  "IconPath": "",
+  "ManifestPath": ""
+}

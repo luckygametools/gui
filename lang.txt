@@ -1,0 +1,99 @@
+简体中文
+繁體中文（繁体中文）
+日本語（日语）
+한국어（韩语）
+ไทย（泰语）
+български（保加利亚语）
+Čeština（捷克语）
+Dansk（丹麦语）
+Deutsch（德语）
+English（英语）
+Español-España（西班牙语 - 西班牙）
+Español - Latinoamérica（西班牙语 - 拉丁美洲）
+Ελληνικά（希腊语）
+Français（法语）
+Italiano（意大利语）
+Bahasa Indonesia（印度尼西亚语）
+Magyar（匈牙利语）
+Nederlands（荷兰语）
+Norsk（挪威语）
+Polski（波兰语）
+Português（葡萄牙语 - 葡萄牙）
+Português-Brasil（葡萄牙语 - 巴西）
+Română（罗马尼亚语）
+Русский（俄语）
+Suomi（芬兰语）
+Svenska（瑞典语）
+Türkçe（土耳其语）
+Tiếng Việt（越南语）
+Українська（乌克兰语）
+
+
+
+简体中文 (Simplified Chinese)
+繁體中文 (Traditional Chinese)
+日本語 (Japanese)
+한국어 (Korean)
+ไทย (Thai)
+Български (Bulgarian)
+Čeština (Czech)
+Dansk (Danish)
+Deutsch (German)
+English
+Español - España (Spanish - Spain)
+Español - Latinoamérica (Spanish - Latin America)
+Ελληνικά (Greek)
+Français (French)
+Italiano (Italian)
+Bahasa Indonesia (Indonesian)
+Magyar (Hungarian)
+Nederlands (Dutch)
+Norsk (Norwegian)
+Polski (Polish)
+Português (Portuguese - Portugal)
+Português - Brasil (Portuguese - Brazil)
+Română (Romanian)
+Русский (Russian)
+Suomi (Finnish)
+Svenska (Swedish)
+Türkçe (Turkish)
+Tiếng Việt (Vietnamese)
+Українська (Ukrainian)
+
+
+
+
+
+這些語言的 LOCALE_SENGLISHLANGUAGENAME（英文語言名稱）分別是：
+
+简体中文 (Simplified Chinese) - Chinese (Simplified)
+繁體中文 (Traditional Chinese) - Chinese (Traditional)
+日本語 (Japanese) - Japanese
+한국어 (Korean) - Korean
+ไทย (Thai) - Thai
+Български (Bulgarian) - Bulgarian
+Čeština (Czech) - Czech
+Dansk (Danish) - Danish
+Deutsch (German) - German
+English - English
+Español - España (Spanish - Spain) - Spanish (Spain)
+Español - Latinoamérica (Spanish - Latin America) - Spanish (Latin America)
+Ελληνικά (Greek) - Greek
+Français (French) - French
+Italiano (Italian) - Italian
+Bahasa Indonesia (Indonesian) - Indonesian
+Magyar (Hungarian) - Hungarian
+Nederlands (Dutch) - Dutch
+Norsk (Norwegian) - Norwegian
+Polski (Polish) - Polish
+Português (Portugal) - Portuguese (Portugal)
+Português - Brasil (Portuguese - Brazil) - Portuguese (Brazil)
+Română (Romanian) - Romanian
+Русский (Russian) - Russian
+Suomi (Finnish) - Finnish
+Svenska (Swedish) - Swedish
+Türkçe (Turkish) - Turkish
+Tiếng Việt (Vietnamese) - Vietnamese
+Українська (Ukrainian) - Ukrainian
+
+這些是Windows系統中使用的標準英文語言名稱。

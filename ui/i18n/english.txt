@@ -1,0 +1,119 @@
+Game=Game
+Speed
+Mod
+Toolbox
+Welfare
+Steam_Game_Imported=Steam Game Imported
+Banner
+Limited_Time_Free=Limited Time Free
+Game_List=Game List
+Search= Search
+Support= Support
+GameId= GameId
+GameName= GameName
+Coming_Soon=Coming Soon
+ImportTime
+Timeout=Time out
+Guide
+Import
+total
+items
+Nothing
+Click
+Please_Restart_Steam=Please Restart Steam
+Waiting_Steam_Active=Waiting Steam Active
+Error_Steam_Active=Error Steam Active
+Success_Steam_Active=Success Steam Active
+Initing_Steam_Env=Initing Steam Env
+You_can_import_your_favorite_games_from_the_game_list_on_the_right=You can import your favorite games from the game list on the right
+Application_initialization_in_progress=Application initialization in progress
+Wait_a_moment=Wait a moment
+Query_Game_List_Error=Query Game List Error
+And_Auto_Retry_Again=And Auto Retry Again
+Settings
+General
+Theme
+Language
+Cache
+Version
+Install
+Path=Path
+Install_Path=Install Path
+Change
+Update
+Check
+Clear
+Account
+Username
+Password
+Save
+Enter
+Email
+Not_found_the_installation_path_for_Steam=Not found the installation path for Steam
+
+Kit_shutdown=Kit has exited, please restart this program (please check for antivirus software, firewall, VPN related software)
+Kit_Connect_error=Kit connection error (please check antivirus software, firewall, VPN related software)
+Kit_Not_Exist=Kit has been deleted, please reinstall the program (please check the antivirus software)
+About
+Quit
+Link
+Need_to_restart_the_application_to_be_available=Need to restart the application to be available
+New_Version=New Version
+Recover_On_Exit=Recover On Exit
+Show_Game_Playing=Show the game being played
+GamePowerGuide=Lucky Game Tools Guide
+Free_Forever=Free Forever
+My_own_modifier_is_currently_under_development=LuckyGameTools Trainer is currently under development
+More_tool_is_currently_under_development=More tool is currently under development
+Recommend_a_few_useful_game_trainers=Recommend a few useful game trainers
+Business_cooperation=Business cooperation
+It_has_previously_donated_to_this_project=It has previously donated to this project
+The_speed_features_is_currently_in_public_beta_Welcome_to_try_it_out=The speed features is currently in public beta. Welcome to try it out!
+Select_All=Select All
+Boost=Boost
+Guide_title=If you can't open the official website, you can try using the right-click administrator to launch this software to speed up access
+Start_with_the_system=Auto Startup
+Clear_Cache_On_Start=Clear Cache On Start Steam
+Start_Minimized=Minimize Startup
+Video_Sound=Video Sound
+Show_18=Display Adult Content
+
+Resource_loading_error_If_it_affects_usage_you_can_click_Refresh_on_the_taskbar=Resource loading error. If it affects usage, you can click 'Refresh' on the taskbar
+
+Starting_acceleration=Starting acceleration
+Use_appid_to_search_accurately_or_refresh_the_game_list_and_wait_for_the_game_name_to_load_refresh_button_on_the_right_side_of_the_search_box=Use appid to search accurately, or refresh the game list and wait for the game name to load (refresh button on the right side of the search box)
+If_you_want_to_add_other_games_please_link_with=If you want to add other games, please link with
+More_hidden_games_can_be_switched_by_clicking_on_the_settings=More<hidden games>can be displayed by clicking the <Settings> button in the upper right corner of the software (game search keywords [auth1, auth2])
+
+The_current_version_is_the_latest_version=The current version is the latest version
+Steam_Power_mode=Steam Power mode
+Pure_mode=Pure mode
+Hid_mode=Hid mode
+
+One_click_Offline_game_platform=One click Offline game platform
+Current_support_game_platform=Current support game platform
+Export_mainfest=export mainfest
+The_exported_manifest_file_can_be_shared_with_any_user_of_LuckyGameTools_software=The exported manifest file can be shared with any user of LuckyGameTools software
+Offline_Success_Please_Check_Game_Platform=Offline Success,Please Check Game Platform
+Export=Export
+Input=Input
+Notice=Notice
+Mark_As_Read=Mark As Read
+Previous=Previous
+Next=Next
+No_new_news=No new news
+Load_Game_Alert=During the loading of a large amount of game resources<br>  This process consumes network resources and CPU Resources are a normal phenomenon and will no longer occupy resources after loading is complete!
+Load_IMG_Alert = If the game information in the list is not displayed correctly, you can try clicking the refresh button on the right.
+Load_Game_Update_Alert = To learn about the latest additions and updates of games on the software, you can check the official website.
+
+
+Generate=Generate
+Generate_Mysterious_Code=Generate Mysterious Code
+Mysterious_Code=Mysterious Code
+The_Generate_Mysterious_Code_Can_Be_Useful_Activation_Denuvo_Game_On_LuckyGameTools=The Generate Mysterious Code Can Be Useful Activation Denuvo Game On LuckyGameTools
+The_Generate_Mysterious_Code_Can_Be_Useful_Play_That_Require_Network_Authorization_Verification_SinglePlayer_Games_On_LuckyGameTools=The Generate Mysterious Code Can Be Useful Play That Require Network Authorization Verification SinglePlayer Games On LuckyGameTools
+Valid_for=Valid for
+seconds=seconds
+Copy=Copy
+Copy_Success=Copy Success
+Copy_Fail=Copy Fail
